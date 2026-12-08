@@ -1,7 +1,7 @@
 {
-  "versionCode": 20002,
-  "versionName": "2.0.2",
-  "apkUrl": "https://github.com/ppcciiss2-ux/korail-macro-updates/releases/download/android-2.0.2/KorailMacro-2.0.2.apk",
-  "sha256": "75456E451791E046F880927B9073CFCD9E09285217A4E0CB7B9D33639BE83A90",
-  "notes": "코레일 서버 인증서 교체로 발생한 연결 오류 수정"
+    "versionCode":  20004,
+    "versionName":  "2.0.4",
+    "apkUrl":  "https://github.com/ppcciiss2-ux/korail-macro-updates/releases/download/android-2.0.4/KorailMacro-2.0.4.apk",
+    "sha256":  "7E3E0B06B663579341896149E776495324440E9D89E2B23DD88BC15C9C9A6CA6",
+    "notes":  "코레일 조회·예약 403(-2000) 오류 수정"
 }
