@@ -1,7 +1,7 @@
 {
-    "versionCode":  20006,
-    "versionName":  "2.0.6",
-    "apkUrl":  "https://github.com/ppcciiss2-ux/korail-macro-updates/releases/download/android-2.0.6/KorailMacro-2.0.6.apk",
-    "sha256":  "CFD89DCC842DED33B28D8DDCABD63D62ADCA16C482C5896AC67B79358257C29A",
-    "notes":  "하단 고정 상태·중지 버튼, 예약번호 가림, 예약 기록 보호, 남색 테마 등 UX 개선"
+    "versionCode":  20007,
+    "versionName":  "2.0.7",
+    "apkUrl":  "https://github.com/ppcciiss2-ux/korail-macro-updates/releases/download/android-2.0.7/KorailMacro-2.0.7.apk",
+    "sha256":  "8E9D20FA4F28C1117EB94F7CA860F0C1F92128BD1F5945382011BC4D64422367",
+    "notes":  "화면 배치·색상을 이전(2.0.5) 모습으로 되돌림 (2.0.6 기능·오류 수정은 유지)"
 }
