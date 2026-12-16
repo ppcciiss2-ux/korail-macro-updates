@@ -1,7 +1,7 @@
 {
-    "versionCode":  20005,
-    "versionName":  "2.0.5",
-    "apkUrl":  "https://github.com/ppcciiss2-ux/korail-macro-updates/releases/download/android-2.0.5/KorailMacro-2.0.5.apk",
-    "sha256":  "C182107FC94E0E4BD7A3517A39F6ED77028EB79ACC0CBFC5FA58F53861BA0023",
-    "notes":  "SRT 통합 역(수서·동탄·평택지제·공주·서대구) 추가 및 운행 불가 구간 조회 실패 사유 표시"
+    "versionCode":  20006,
+    "versionName":  "2.0.6",
+    "apkUrl":  "https://github.com/ppcciiss2-ux/korail-macro-updates/releases/download/android-2.0.6/KorailMacro-2.0.6.apk",
+    "sha256":  "CFD89DCC842DED33B28D8DDCABD63D62ADCA16C482C5896AC67B79358257C29A",
+    "notes":  "하단 고정 상태·중지 버튼, 예약번호 가림, 예약 기록 보호, 남색 테마 등 UX 개선"
 }
