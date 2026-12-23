@@ -1,7 +1,7 @@
 {
-    "versionCode":  20007,
-    "versionName":  "2.0.7",
-    "apkUrl":  "https://github.com/ppcciiss2-ux/korail-macro-updates/releases/download/android-2.0.7/KorailMacro-2.0.7.apk",
-    "sha256":  "8E9D20FA4F28C1117EB94F7CA860F0C1F92128BD1F5945382011BC4D64422367",
-    "notes":  "화면 배치·색상을 이전(2.0.5) 모습으로 되돌림 (2.0.6 기능·오류 수정은 유지)"
+    "versionCode":  20008,
+    "versionName":  "2.0.8",
+    "apkUrl":  "https://github.com/ppcciiss2-ux/korail-macro-updates/releases/download/android-2.0.8/KorailMacro-2.0.8.apk",
+    "sha256":  "B961C9120CE5AA7DDFA85F8DF0B3D4EAD3A7B9FD49F58EF945CC39775BE37A90",
+    "notes":  "코레일 연결 선언을 최신 버전으로 갱신"
 }
